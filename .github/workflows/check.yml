@@ -1,0 +1,36 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  formula:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - name: style, audit, install and test
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: 1
+          HOMEBREW_NO_INSTALL_CLEANUP: 1
+        run: |
+          [ "$RUNNER_OS" = macOS ] || eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          brew update
+          mkdir -p "$(brew --repository)/Library/Taps/jackeddisciple"
+          cp -R "$PWD" "$(brew --repository jackeddisciple/tap)"
+          brew trust jackeddisciple/tap
+          brew style jackeddisciple/tap
+          brew audit --strict --online --formula jackeddisciple/tap/pipberry
+          brew install jackeddisciple/tap/pipberry
+          brew test jackeddisciple/tap/pipberry
+          pipberry version
