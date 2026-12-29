@@ -4,32 +4,32 @@ class Pipberry < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/jackeddisciple/pipberry/releases/download/v0.1.9"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "3c074c8f0b7e80d8eb0d56265363a27719a142709a7c1b0011f2877339ca8eff"
-    sha256 cellar: :any_skip_relocation, sonoma:       "208325ba449cf8b942e5964719170c764ee48f6fed2fb257213a690c26bae9ea"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "6b62843d1ca8859db8d2ce1f69974e90040ed1009311b77f24df461b119a9ac3"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "8ba41de7187ded15cd28c76126d2f95b4a63d16372aaa7f5fa771c87064658c3"
+    root_url "https://github.com/jackeddisciple/pipberry/releases/download/v0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "8bb86c6388550ec1e1ba73084aa32459a31daa2711728f04fb37a316fe6c2f1a"
+    sha256 cellar: :any_skip_relocation, sonoma:       "6cd8dd86747fc52da9d5bc8b5308a8915d71c15dd207ef3cf2fb827a5acf276a"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "92e266434b9079574828abbe0fa8107ac380aab44aae5ec62963533fbc99b7be"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "068ed0b43457ba19e2b2bcd3e700ad6b6c5651c20df4174af3962eb01ffa00fc"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.1.9/pipberry_0.1.9_darwin_arm64.tar.gz"
-      sha256 "931db74f13503af1c083855ae523672bc6b29c7976811e442709c31ea0fff5ef"
+      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.2.0/pipberry_0.2.0_darwin_arm64.tar.gz"
+      sha256 "9cc578a6bc622c06374a8a9a5d7e24c399a8581846460d51eb3d1503a35e36da"
     end
     on_intel do
-      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.1.9/pipberry_0.1.9_darwin_amd64.tar.gz"
-      sha256 "6923650d7121f6a886ee0baaa259835740495e4680507612b7e909b82898bac5"
+      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.2.0/pipberry_0.2.0_darwin_amd64.tar.gz"
+      sha256 "8da02d3e799432ed97d363af1e0f8cbf217e2db9d231c77f2b85efe860802949"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.1.9/pipberry_0.1.9_linux_arm64.tar.gz"
-      sha256 "535861c22a7f53b756707c9761362967c63af36586bde9c89e8cc6440955ad8b"
+      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.2.0/pipberry_0.2.0_linux_arm64.tar.gz"
+      sha256 "d2a8342fb25088f320808cebe0aee61e37909f72e51f05a192e56e6a2daa9756"
     end
     on_intel do
-      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.1.9/pipberry_0.1.9_linux_amd64.tar.gz"
-      sha256 "ced5f4c3e591a073ad458a553d29fc96896d5c9bf92fbb0699cd577545b345eb"
+      url "https://github.com/jackeddisciple/pipberry/releases/download/v0.2.0/pipberry_0.2.0_linux_amd64.tar.gz"
+      sha256 "4247e8672526dbb1f61e077b43d573aec7124e069f24315fc5a24e8a2b22db0f"
     end
   end
 
